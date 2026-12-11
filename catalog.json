@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "sevranty-ai-skills",
+  "status": "published",
+  "visibility": "public",
+  "source_of_truth": false,
+  "generated_distribution_only": true,
+  "skills": [
+    {
+      "skill_id": "venera",
+      "version": "0.1.0",
+      "kind": "atomic",
+      "license": "MIT",
+      "public_release_url": "https://gist.github.com/sevranty/0adb2fdd3be34ca17a12f6404c51bcd1/e47614c7756ebf474109db54d7da1e8b6ac60074",
+      "release_revision": "e47614c7756ebf474109db54d7da1e8b6ac60074",
+      "autonomy_level": "A0",
+      "validated_clients": [],
+      "release_state": "released",
+      "description": "Стратегический анализ решений: факты, альтернативы, риски и обратимость."
+    },
+    {
+      "skill_id": "mercury",
+      "version": "0.1.0",
+      "kind": "atomic",
+      "license": "MIT",
+      "public_release_url": "https://gist.github.com/sevranty/63ccf0c2d14af36e94eb58ab077cac73/1963e05bdda3538232dde17f6e12e730363f7dc7",
+      "release_revision": "1963e05bdda3538232dde17f6e12e730363f7dc7",
+      "autonomy_level": "A0",
+      "validated_clients": [],
+      "release_state": "released",
+      "description": "Переговорные сообщения на русском языке с сохранением интересов и границ."
+    },
+    {
+      "skill_id": "jupiter",
+      "version": "0.1.0",
+      "kind": "atomic",
+      "license": "MIT",
+      "public_release_url": "https://gist.github.com/sevranty/cb629e22e80d2e83037ad2bb155947a6/6999b2d1cfd88a90e362f920e802af10659991d5",
+      "release_revision": "6999b2d1cfd88a90e362f920e802af10659991d5",
+      "autonomy_level": "A0",
+      "validated_clients": [],
+      "release_state": "deprecated",
+      "description": "Исторический выпуск. Для универсальных переговоров используйте Mercury."
+    }
+  ]
+}
