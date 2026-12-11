@@ -56,15 +56,15 @@
     },
     {
       "skill_id": "keep-calm-and-stay-deadly",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "kind": "atomic",
       "license": "MIT",
-      "public_release_url": "https://github.com/sevranty/ai-skills/tree/6bfbc56724ad57d6cc7089b4a3ac4f29891234d7/skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly",
-      "release_revision": "6bfbc56724ad57d6cc7089b4a3ac4f29891234d7",
+      "public_release_url": "https://github.com/sevranty/ai-skills/tree/60fba17066a1a2ccc285b9469b89f43e65dc89b3/skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly",
+      "release_revision": "60fba17066a1a2ccc285b9469b89f43e65dc89b3",
       "autonomy_level": "A0",
       "validated_clients": [],
       "release_state": "released",
-      "description": "Краткий стратегический ответ на несистемную критику без усиления слабой аргументации."
+      "description": "Краткий ответ на несистемную критику и структурированная классификация проблем входа."
     }
   ]
 }
