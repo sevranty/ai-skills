@@ -41,6 +41,18 @@
       "validated_clients": [],
       "release_state": "deprecated",
       "description": "Исторический выпуск. Для универсальных переговоров используйте Mercury."
+    },
+    {
+      "skill_id": "no-drama-just-facts",
+      "version": "0.1.0",
+      "kind": "atomic",
+      "license": "MIT",
+      "public_release_url": "https://github.com/sevranty/ai-skills/tree/a2a56d68f88c3844c5337c4f26ae95e0489defe1/skills/no-drama-just-facts/0.1.0/no-drama-just-facts",
+      "release_revision": "a2a56d68f88c3844c5337c4f26ae95e0489defe1",
+      "autonomy_level": "A0",
+      "validated_clients": [],
+      "release_state": "released",
+      "description": "Два кратких нейтральных рабочих ответа на разговорном русском и сравнительная оценка возможного восприятия."
     }
   ]
 }
