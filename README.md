@@ -11,7 +11,7 @@
 
   - [Пять готовых промптов](skills/no-drama-just-facts/PROMPTS.md)
 
-- [Keep Calm and Stay Deadly 0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md) — стратегический ответ на несистемную критику. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/TESTS.md).
+- [Keep Calm and Stay Deadly 0.2.0](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/SKILL.md) — стратегический ответ и классификация проблем входа. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/TESTS.md). [Предыдущая версия 0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md).
 
 ## Как использовать
 
