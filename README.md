@@ -7,7 +7,7 @@
 - [Venera 0.1.0](https://gist.github.com/sevranty/0adb2fdd3be34ca17a12f6404c51bcd1/e47614c7756ebf474109db54d7da1e8b6ac60074) — Стратегический анализ решений: факты, альтернативы, риски и обратимость.
 - [Mercury 0.1.0](https://gist.github.com/sevranty/63ccf0c2d14af36e94eb58ab077cac73/1963e05bdda3538232dde17f6e12e730363f7dc7) — Переговорные сообщения на русском языке с сохранением интересов и границ.
 
-- [No Drama, Just Facts 0.1.1](skills/no-drama-just-facts/0.1.1/no-drama-just-facts/SKILL.md) — два кратких ответа на разговорном русском и оценка возможного восприятия с четырёх позиций.
+- [No Drama, Just Facts 0.2.0](skills/no-drama-just-facts/0.2.0/no-drama-just-facts/SKILL.md) — два кратких ответа на разговорном русском и оценка возможного восприятия с четырёх позиций.
 
 ## Как использовать
 
