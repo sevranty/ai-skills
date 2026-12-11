@@ -13,6 +13,8 @@
 
 - [Keep Calm and Stay Deadly 0.2.0](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/SKILL.md) — стратегический ответ и классификация проблем входа. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/TESTS.md). [Предыдущая версия 0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md).
 
+  - [Пять готовых промптов](skills/keep-calm-and-stay-deadly/PROMPTS.md)
+
 ## Как использовать
 
 Откройте ссылку на выпуск, скачайте все файлы и поместите их в папку навыка выбранного клиента либо используйте SKILL.md как инструкцию. Нужен собственный ИИ-помощник. Совместимость конкретных клиентов пока не подтверждена испытаниями.
