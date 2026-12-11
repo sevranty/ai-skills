@@ -53,6 +53,18 @@
       "validated_clients": [],
       "release_state": "released",
       "description": "Два кратких нейтральных рабочих ответа на разговорном русском и сравнительная оценка возможного восприятия."
+    },
+    {
+      "skill_id": "keep-calm-and-stay-deadly",
+      "version": "0.1.0",
+      "kind": "atomic",
+      "license": "MIT",
+      "public_release_url": "https://github.com/sevranty/ai-skills/tree/6bfbc56724ad57d6cc7089b4a3ac4f29891234d7/skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly",
+      "release_revision": "6bfbc56724ad57d6cc7089b4a3ac4f29891234d7",
+      "autonomy_level": "A0",
+      "validated_clients": [],
+      "release_state": "released",
+      "description": "Краткий стратегический ответ на несистемную критику без усиления слабой аргументации."
     }
   ]
 }
