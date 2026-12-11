@@ -11,6 +11,8 @@
 
   - [Пять готовых промптов](skills/no-drama-just-facts/PROMPTS.md)
 
+- [Keep Calm and Stay Deadly 0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md) — стратегический ответ на несистемную критику. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/TESTS.md).
+
 ## Как использовать
 
 Откройте ссылку на выпуск, скачайте все файлы и поместите их в папку навыка выбранного клиента либо используйте SKILL.md как инструкцию. Нужен собственный ИИ-помощник. Совместимость конкретных клиентов пока не подтверждена испытаниями.
