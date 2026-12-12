@@ -11,7 +11,7 @@
 
   - [Пять готовых промптов](skills/no-drama-just-facts/PROMPTS.md)
 
-- [Keep Calm and Stay Deadly 0.4.0](skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md) — отдельные копируемые реплики, естественный стиль и защита открытого вопроса. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/TESTS.md). Предыдущие версии: [0.3.0](skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md), [0.2.0](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/SKILL.md), [0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md).
+- [Keep Calm and Stay Deadly 0.4.1](skills/keep-calm-and-stay-deadly/0.4.1/keep-calm-and-stay-deadly/SKILL.md) — отдельные копируемые реплики, естественный стиль и защита открытого вопроса. [Проверочные сценарии](skills/keep-calm-and-stay-deadly/0.4.1/keep-calm-and-stay-deadly/TESTS.md). Предыдущие версии: [0.4.0](skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md), [0.3.0](skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md), [0.2.0](skills/keep-calm-and-stay-deadly/0.2.0/keep-calm-and-stay-deadly/SKILL.md), [0.1.0](skills/keep-calm-and-stay-deadly/0.1.0/keep-calm-and-stay-deadly/SKILL.md).
 
   - [Пять готовых промптов](skills/keep-calm-and-stay-deadly/PROMPTS.md)
 
