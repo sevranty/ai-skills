@@ -1,4 +1,4 @@
-# Keep Calm and Stay Deadly 0.3.0 — пять готовых промптов
+# Keep Calm and Stay Deadly 0.4.0 — пять готовых промптов
 
 Скопируйте любой блок целиком. К первым трём приложите соответствующий материал. Последние два — синтетические примеры. Каждый вызов запрашивает три варианта ответа и обязательный аналитический блок по правилам навыка. Аналитический блок предназначен для пользователя, не для пересылки собеседнику. `@github` — необязательное обращение к подключению GitHub в клиентах, где оно поддерживается; в других клиентах его можно убрать. Ссылка не гарантирует загрузку навыка.
 
@@ -6,9 +6,9 @@
 
 ```plaintext
 Ответь на сообщение со скриншота.
-Три разных варианта ответа, затем один блок классификации проблем с эмодзи.
+Три варианта ответа, каждый в отдельном блоке кода plaintext. Затем один блок классификации проблем с эмодзи и жирными акцентами. Не подсказывай собеседнику выгодные ответы и не закрывай открытый вопрос за меня.
 Прочитай и строго примени навык Keep Calm and Stay Deadly:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md
 Если не удалось загрузить навык — сообщи об этом, не имитируй применение. @github
 ```
 
@@ -16,9 +16,9 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-s
 
 ```plaintext
 Ответь на приложенное письмо.
-Три разных варианта ответа, затем один блок классификации проблем с эмодзи.
+Три варианта ответа, каждый в отдельном блоке кода plaintext. Затем один блок классификации проблем с эмодзи и жирными акцентами. Не подсказывай собеседнику выгодные ответы и не закрывай открытый вопрос за меня.
 Прочитай и строго примени навык Keep Calm and Stay Deadly:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md
 Если не удалось загрузить навык — сообщи об этом, не имитируй применение. @github
 ```
 
@@ -26,9 +26,9 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-s
 
 ```plaintext
 Ответь на претензии в приложенном документе.
-Три разных варианта ответа, затем один блок классификации проблем с эмодзи.
+Три варианта ответа, каждый в отдельном блоке кода plaintext. Затем один блок классификации проблем с эмодзи и жирными акцентами. Не подсказывай собеседнику выгодные ответы и не закрывай открытый вопрос за меня.
 Прочитай и строго примени навык Keep Calm and Stay Deadly:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md
 Если не удалось загрузить навык — сообщи об этом, не имитируй применение. @github
 ```
 
@@ -36,9 +36,9 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-s
 
 ```plaintext
 Ответь на сообщение: «За день закрыто всего две задачи. Очевидно, что загрузка недостаточная».
-Три разных варианта ответа, затем один блок классификации проблем с эмодзи.
+Три варианта ответа, каждый в отдельном блоке кода plaintext. Затем один блок классификации проблем с эмодзи и жирными акцентами. Не подсказывай собеседнику выгодные ответы и не закрывай открытый вопрос за меня.
 Прочитай и строго примени навык Keep Calm and Stay Deadly:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md
 Если не удалось загрузить навык — сообщи об этом, не имитируй применение. @github
 ```
 
@@ -46,8 +46,8 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-s
 
 ```plaintext
 Ответь на сообщение: «Макет должен полностью соответствовать согласованному образцу, но при этом совсем не быть на него похожим».
-Три разных варианта ответа, затем один блок классификации проблем с эмодзи.
+Три варианта ответа, каждый в отдельном блоке кода plaintext. Затем один блок классификации проблем с эмодзи и жирными акцентами. Не подсказывай собеседнику выгодные ответы и не закрывай открытый вопрос за меня.
 Прочитай и строго примени навык Keep Calm and Stay Deadly:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly/SKILL.md
 Если не удалось загрузить навык — сообщи об этом, не имитируй применение. @github
 ```
