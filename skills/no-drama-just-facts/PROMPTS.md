@@ -1,4 +1,4 @@
-# No Drama, Just Facts 0.3.0 — пять готовых промптов
+# No Drama, Just Facts 0.3.1 — пять готовых промптов
 
 Скопируйте любой блок целиком. Первый черновик предоставлен пользователем; остальные четыре — вымышленные примеры. Грубость во входе служит материалом для редакции, не образцом сообщения для отправки. `@github` — необязательное обращение к подключению GitHub в клиентах, где оно поддерживается; в других клиентах его можно убрать. Ссылка не гарантирует загрузку навыка.
 
@@ -7,7 +7,7 @@
 ```plaintext
 Перепиши: "Я весь ебаный день делала вам баннеры, а не сидела с секундомером, засекая каждый свой пук. Потом разгребала ваши высосанные из пальца комментарии, в которых, блядь, ни грамма конкретики. Какого хуя вы доебались до меня со своим контролем? Может, для начала научитесь нормально ставить задачи и давать внятную обратную связь, а потом будете считать, сколько минут я потратила на разгребание вашего ебаного бардака?"
 Прочитай и строго примени навык:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.0/no-drama-just-facts/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.1/no-drama-just-facts/SKILL.md
 Если не удалось загрузить навык — сообщи об этом. @github
 ```
 
@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-f
 ```plaintext
 Перепиши: "Вы опять поменяли требования к макету после согласования. Я уже третий раз переделываю один и тот же экран. Какого хуя вы сначала просите одно, потом другое? Скажите уже конкретно, что оставляем и что меняем."
 Прочитай и строго примени навык:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.0/no-drama-just-facts/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.1/no-drama-just-facts/SKILL.md
 Если не удалось загрузить навык — сообщи об этом. @github
 ```
 
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-f
 ```plaintext
 Перепиши: "Заебали пугать меня взысканием. Если считаете, что я что-то нарушил, скажите нормально что именно. Я не собираюсь гадать, что вы там имеете в виду."
 Прочитай и строго примени навык:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.0/no-drama-just-facts/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.1/no-drama-just-facts/SKILL.md
 Если не удалось загрузить навык — сообщи об этом. @github
 ```
 
@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-f
 ```plaintext
 Перепиши: "Как я, блядь, должен доделать макет, если у меня нет доступа к исходникам? Я уже попросил открыть доступ. Вы сначала дайте мне файлы, потом спрашивайте почему не готово."
 Прочитай и строго примени навык:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.0/no-drama-just-facts/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.1/no-drama-just-facts/SKILL.md
 Если не удалось загрузить навык — сообщи об этом. @github
 ```
 
@@ -43,6 +43,6 @@ https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-f
 ```plaintext
 Перепиши: "Мне уже дали две задачи на сегодня, а теперь вы кидаете третью и тоже требуете сегодня. Я не могу сделать всё одновременно. Хватит говорить что всё срочное, скажите что делать первым."
 Прочитай и строго примени навык:
-https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.0/no-drama-just-facts/SKILL.md
+https://raw.githubusercontent.com/sevranty/ai-skills/main/skills/no-drama-just-facts/0.3.1/no-drama-just-facts/SKILL.md
 Если не удалось загрузить навык — сообщи об этом. @github
 ```
