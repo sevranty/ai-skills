@@ -56,15 +56,15 @@
     },
     {
       "skill_id": "keep-calm-and-stay-deadly",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "kind": "atomic",
       "license": "MIT",
-      "public_release_url": "https://github.com/sevranty/ai-skills/tree/52ad60d3781e933d984e8423530905466907edf9/skills/keep-calm-and-stay-deadly/0.3.0/keep-calm-and-stay-deadly",
-      "release_revision": "52ad60d3781e933d984e8423530905466907edf9",
+      "public_release_url": "https://github.com/sevranty/ai-skills/tree/78f02dc25ab0de59e0930766f5ac1e0628f527ea/skills/keep-calm-and-stay-deadly/0.4.0/keep-calm-and-stay-deadly",
+      "release_revision": "78f02dc25ab0de59e0930766f5ac1e0628f527ea",
       "autonomy_level": "A0",
       "validated_clients": [],
       "release_state": "released",
-      "description": "Краткий стратегический ответ: устойчивый разговорный стиль, разные речевые ходы и обязательный анализ."
+      "description": "Краткий стратегический ответ: отдельные копируемые реплики, естественный стиль, защита открытого вопроса и визуальная классификация."
     }
   ]
 }
